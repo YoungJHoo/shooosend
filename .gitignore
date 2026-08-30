@@ -1,0 +1,59 @@
+.idea
+
+# Pub workspace resolution output
+/.dart_tool/
+
+# Rust workspace build output
+/target/
+
+# Linux AppImage
+/app/AppDir
+/app/appimage-build
+
+.refena_inspector/
+
+/secrets
+
+# FVM Version Cache
+.fvm/
+
+# macOS
+.DS_Store
+
+# Generated at build time by makepri (see support/scripts/compile_windows_msix_helper.ps1)
+/support/build/msix/content/resources.pri
+
+# Flutter / Dart build outputs (all platforms)
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/ephemeral/
+
+# Android build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+*.keystore
+*.jks
+*.sign
+app/release/
+app/debug/
+app/profile/
+
+# Rust build artifacts (additional)
+**/target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+Thumbs.db
+
+# Temporary / local
+*.log
+*.tmp
+*.bak
